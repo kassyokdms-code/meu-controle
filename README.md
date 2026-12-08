@@ -14,7 +14,10 @@ Aplicativo independente para organização financeira e compras do casal.
 - Supabase exclusivo: `wqtzjhwwxjpmyusygmml`
 - URL: `https://wqtzjhwwxjpmyusygmml.supabase.co`
 - Biblioteca: `@supabase/supabase-js@2.105.0`
-- Publicação: Cloudflare Pages/Workers independente, a configurar.
+- Hospedagem: Cloudflare Workers Static Assets
+- Arquivos públicos: `public/`
+- Configuração de publicação: `wrangler.jsonc`
+- Comando de publicação: `npx wrangler deploy`
 
 ## Configuração necessária
 1. No Supabase do Meu Controle, habilitar Authentication > Sign In / Providers > Anonymous Sign-Ins.
